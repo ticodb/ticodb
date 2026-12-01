@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="t">
+  <title id="t">tico.gg terminal card: whois ticodb. Tico Ituarte, solutions architect.</title>
+  <rect width="880" height="200" rx="10" fill="#1b1c24"/>
+  <rect x=".5" y=".5" width="879" height="199" rx="9.5" fill="none" stroke="#474857"/>
+  <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace">
+    <text x="40" y="52" font-size="22" font-weight="700" fill="#f4ede7" textLength="106" lengthAdjust="spacingAndGlyphs">tico.gg<tspan fill="#ffb29d">_</tspan></text>
+    <text x="40" y="118" font-size="46" font-weight="700" fill="#f4ede7" textLength="386" lengthAdjust="spacingAndGlyphs"><tspan fill="#ffb29d">$</tspan> whois ticodb</text>
+    <rect x="454" y="80" width="24" height="46" fill="#ffb29d"/>
+    <text x="40" y="162" font-size="26" fill="#bcb9ca" textLength="530" lengthAdjust="spacingAndGlyphs">Tico Ituarte · solutions architect</text>
+  </g>
+</svg>
